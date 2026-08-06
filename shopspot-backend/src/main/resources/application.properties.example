@@ -1,0 +1,5 @@
+spring.datasource.url=jdbc:mysql://localhost:3306/shopspot
+spring.datasource.username=your_mysql_username
+spring.datasource.password=your_mysql_password
+groq.api.key=your_groq_api_key_here
+jwt.secret=your_jwt_secret_here
